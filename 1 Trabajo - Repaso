@@ -237,15 +237,15 @@ WHERE nombre IN (&#39;Ciudad Autonoma de Buenos Aires&#39;);
 1) Select * from Clientes;
 2) Select nombre from Provincias;
 3) :)
-4) Select * from Productos order by precio asc 3;
-5) Select * from Ciudades order by poblacion asc 1;
+4) Select * from Productos order by precio asc limit 3;
+5) Select * from Ciudades order by poblacion asc limit 1;
 6) Select * from Provincias where poblacion > 100000 and poblacion < 1000000
-7) Select * from Clientes c join Ciudades ciu on c.id_cliente = ciu.localidad
-8) Select * from Ciudades c join Provincias pr on c.id_ciudad = pr.provincia
-9) Select Sum (cantidad) from Productos;
-10) Select Prom(precio) from Productos;
-11) Select Count (id_cliente) from Clientes;
-12) Select * from Ciudades order by poblacion asc 3;
+7) Select * from Clientes c join Ciudades ciu on c.localidad = ciu.nombre
+8) Select * from Ciudades c join Provincias pr on c.provincia = pr.nombre
+9) Select Sum(stock) from Productos;
+10) Select AVG(precio) from Productos;
+11) Select Count(*) from Clientes;
+12) Select * from Ciudades order by poblacion asc limit 3;
 13) Select * from Productos where stock < 10;
 14) :)
 15) Select * from Compras order by fecha desc limit 1;
